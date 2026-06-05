@@ -1,0 +1,384 @@
+/* =========================================
+   HALO UNIVERSE MAIN STYLESHEET
+========================================= */
+
+/* ==================================
+   RESET
+===================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ==================================
+   BODY and BAK GROUND IMAGE
+===================================== */
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: white;
+    text-align: center;
+    line-height: 1.6;
+
+    background-image:
+        url("image_races/background2a.jpg"),
+        url("image_races/background2b.jpg");
+
+    background-position:
+        left top,
+        right top;
+
+    background-repeat:
+        repeat-y,
+        repeat-y;
+
+    background-size:
+        50% auto,
+        50% auto;
+}
+
+/* ==================================
+   HEADINGS
+===================================== */
+h1 {
+    margin: 30px 0 20px;
+    font-size: 42px;
+    color: #00ccff;
+    text-shadow: 0 0 10px rgba(0,204,255,0.6);
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #00ccff;
+}
+
+h3 {
+    margin: 15px 0 10px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* ==================================
+   LINKS
+===================================== */
+a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* ==================================
+   NAVIGATION and LINKS
+===================================== */
+nav {
+    margin: 25px 0 30px;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 22px;
+    background-color: #111827;
+    color: #00ccff;
+    border: 2px solid #00ccff;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(0,204,255,0.5);
+}
+
+nav a:hover {
+    background-color: #00ccff;
+    color: black;
+    transform: translateY(-5px);
+}
+
+/* ==================================
+   BOXES
+===================================== */
+.story,
+.box {
+    width: 80%;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #111;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(255,255,255,0.1);
+}
+
+/* ==================================
+   GALLERIES RACES - Halo
+===================================== */
+.race-gallery {
+    width: 90%;
+    height: 660px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+}
+
+/* ===================================
+   GALLERIES CHARACTERS UNCH -> FLOOD
+====================================== */
+.character-gallery {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+/* ===================================
+   CARDS
+====================================== */
+.card {
+    background: #111;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px gray;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.card h3 {
+    font-size: 22px;
+    color: #00ccff;
+}
+
+.card p {
+    padding: 10px 20px 20px;
+}
+
+/* ===================================
+   SLIDESHOW
+===================================== */
+.slideshow-card {
+    width: 98%;
+    margin: 20px auto;
+    background: #111;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px gray;
+}
+
+.slideshow-container {
+    position: relative;
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.slideshow-container img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    animation: fade 30s infinite;
+}
+
+.slideshow-container img:nth-child(1) { animation-delay: 0s; }
+.slideshow-container img:nth-child(2) { animation-delay: 5s; }
+.slideshow-container img:nth-child(3) { animation-delay: 10s; }
+.slideshow-container img:nth-child(4) { animation-delay: 15s; }
+.slideshow-container img:nth-child(5) { animation-delay: 20s; }
+.slideshow-container img:nth-child(6) { animation-delay: 25s; }
+.slideshow-container img:nth-child(7) { animation-delay: 30s; }
+.slideshow-container img:nth-child(8) { animation-delay: 35s; }
+.slideshow-container img:nth-child(9) { animation-delay: 40s; }
+.slideshow-container img:nth-child(10) { animation-delay: 45s; }
+.slideshow-container img:nth-child(11) { animation-delay: 50s; }
+.slideshow-container img:nth-child(12) { animation-delay: 55s; }
+
+@keyframes fade {
+    0% { opacity: 0; }
+    5% { opacity: 1; }
+    20% { opacity: 1; }
+    25% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+/* ===================================
+   OVERLAY TEXT ON SLIDESHOW
+===================================== */
+
+.slideshow-container {
+    position: relative; /* already exists but safe */
+}
+
+.story-box {
+    position: bottom;
+    top: 20%;
+    left: 10%;
+    width: 70%;
+
+    background: rgba(0, 0, 0, 0.1);
+    color: white;
+    padding: 20px;
+
+    z-index: 999; /* THIS makes it stay on top */
+}
+
+
+/* ===================================
+   ROW LAYOUT (EVENT PAGE) History.HTML
+===================================== */
+.row {
+    width: 85%;
+    margin: 40px auto;
+    display: flex;
+    gap: 20px;
+    align-items: stretch;
+}
+
+.photo-box img {
+    width: 300px;
+    height: 100%;
+    object-fit: cover;
+}
+
+.text-box {
+    flex: 1;
+    padding: 25px;
+    background: #111;
+    border-radius: 10px;
+    text-align: left;
+}
+
+/* ===================================
+   BUTTON
+===================================== */
+.button {
+    display: inline-block;
+    margin: 30px auto;
+    padding: 12px 24px;
+    background: #00ccff;
+    color: black;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* ===================================
+   GALLERY FLEX - gallery.html
+===================================== */
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.gallery img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #ddd;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+}
+
+/* ===================================
+   VIDEO
+===================================== */
+.video-grid {
+    width: 90%;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    justify-items: center;
+}
+
+.video-item video {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,204,255,0.4);
+}
+
+/* ===================================
+   AUTHOR PAGE
+===================================== */
+.page-container {
+    display: flex;
+    justify-content: center;
+}
+
+.author-card {
+    background: #1a1a1a;
+    padding: 70px 60px;
+    max-width: 1000px;
+    width: 100%;
+    border: 10px solid #444;
+    text-align: justify;
+}
+
+.author-title {
+    text-align: center;
+    color: #00ccff;
+    font-size: 2.4em;
+}
+
+/* ===================================
+   RESPONSIVE
+===================================== */
+@media (max-width: 1000px) {
+    .race-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .row {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 600px) {
+    h1 { font-size: 30px; }
+
+    .race-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .slideshow-container {
+        height: 300px;
+    }
+
+    nav a {
+        display: block;
+        width: 80%;
+        margin: 10px auto;
+    }
+}
